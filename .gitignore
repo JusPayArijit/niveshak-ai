@@ -1,15 +1,17 @@
 # Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
 
-# dependencies
+# ─── Dependencies ───────────────────────────
 node_modules/
 
-# Expo
+# ─── Expo ───────────────────────────────────
 .expo/
 dist/
 web-build/
 expo-env.d.ts
 
-# Native
+# ─── Native (generated) ─────────────────────
+/android/
+/ios/
 .kotlin/
 *.orig.*
 *.jks
@@ -18,24 +20,44 @@ expo-env.d.ts
 *.key
 *.mobileprovision
 
-# Metro
+# ─── Metro ──────────────────────────────────
 .metro-health-check*
 
-# debug
+# ─── Environment Variables ──────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+# .env.example is intentionally NOT ignored — safe to commit
+
+# ─── Build outputs ──────────────────────────
+build/
+coverage/
+*.log
+
+# ─── Debug ──────────────────────────────────
 npm-debug.*
 yarn-debug.*
 yarn-error.*
 
-# macOS
-.DS_Store
-*.pem
-
-# local env files
-.env*.local
-
-# typescript
+# ─── TypeScript ─────────────────────────────
 *.tsbuildinfo
 
-# generated native folders
-/ios
-/android
+# ─── macOS ──────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+*.pem
+
+# ─── IDE ────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ─── EAS ────────────────────────────────────
+.easignore
+

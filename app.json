@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "niveshak-ai",
+    "name": "Niveshak.AI",
     "slug": "niveshak-ai",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -9,14 +9,21 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0A1628"
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#0A1628",
+      "barStyle": "light-content",
+      "translucent": false
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.niveshak.ai"
     },
     "android": {
+      "package": "com.niveshak.ai",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0A1628",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -25,6 +32,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_EAS_PROJECT_ID"
+      }
     }
   }
 }
