@@ -4,6 +4,17 @@ export const Colors = {
   navyLight: '#112240',
   navyMid: '#1a3560',
 
+  // Dark / Landing
+  black: '#0D0D0D',
+  blackCard: '#1A1A1A',
+  blackBorder: '#2A2A2A',
+
+  // Lime green — Landing accent
+  lime: '#A3E635',
+  limeLight: '#BEF264',
+  limeDark: '#84CC16',
+  limePale: '#F0FDF0',
+
   // Accent
   gold: '#F4A924',
   goldLight: '#fbbf4a',

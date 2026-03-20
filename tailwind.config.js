@@ -13,6 +13,17 @@ module.exports = {
           light: '#112240',
           mid: '#1a3560',
         },
+        black: {
+          DEFAULT: '#0D0D0D',
+          card: '#1A1A1A',
+          border: '#2A2A2A',
+        },
+        lime: {
+          DEFAULT: '#A3E635',
+          light: '#BEF264',
+          dark: '#84CC16',
+          pale: '#F0FDF0',
+        },
         gold: {
           DEFAULT: '#F4A924',
           light: '#fbbf4a',
